@@ -1,6 +1,6 @@
 import os
 
-PITCH = "In *ChronoCello*, play a blind cellist whose sheet music alters architecture; play a wrong note and watch the suspension bridge snap."
+PITCH = "Suture: tie off a severed aorta during a magnitude 8 tremor, dropping your surgical clamp as fluorescent lights explode overhead."
 
 def main():
     if len(PITCH) > 140:
